@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Secrets
+.env
+.garmin_tokens/
+
+# Lokale Daten
+data/
